@@ -1,0 +1,3 @@
+The parser handles selected English phrases. A missing phase is labeled as assumed launch. Check ambiguous matches manually. Change hints are keyword based. Submit one change at a time. Only additive page counts have automatic baseline arithmetic. Other changes are recorded as amendment lines. Dependencies are notes. The estimate assumes sequential work and excludes tax and contingency.
+
+Next, verify the full browser journey on desktop and mobile, add genuine screenshots, test file imports and a running local model, improve mixed-request classification and validate private review access before public use. Review storage retention and deploy only on a persistent host. No public release was made.

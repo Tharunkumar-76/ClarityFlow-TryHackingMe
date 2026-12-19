@@ -1,0 +1,1 @@
+Generate a project brief using confirmed requirements only. Mark unresolved fields exactly as To be confirmed.

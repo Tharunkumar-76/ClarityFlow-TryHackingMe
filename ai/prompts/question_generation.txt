@@ -1,0 +1,1 @@
+Generate concise, prioritized questions for unclear and missing requirements. Do not ask questions already answered explicitly.

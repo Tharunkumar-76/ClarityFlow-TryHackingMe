@@ -1,5 +1,9 @@
-# API Documentation
+# API
 
-- `GET /api/v1/health` — Service health check.
-- `POST /api/v1/analyze` — Extracts requirements, flags vague terms, detects missing scope areas, and generates clarification questions.
-- `POST /api/v1/scope-check` — Evaluates a mid-project client request against confirmed requirements and estimates add-on hours and cost.
+## `GET /health`
+Returns service health.
+
+## `POST /analyze`
+Request: `{ "text": "client request text (20–30000 chars)" }`
+
+Returns readiness score/status, requirements, conflicts, brief, checklist, and clarification questions. The current implementation is a starter rule-based analyzer.

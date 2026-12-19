@@ -1,0 +1,1 @@
+Classify each requirement as confirmed, unclear, or missing. A contradiction makes the affected requirement unclear.

@@ -1,0 +1,16 @@
+{
+  "buildCommand": "",
+  "outputDirectory": "frontend",
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.py" },
+    { "source": "/round3", "destination": "/api/index.py" },
+    { "source": "/round3/(.*)", "destination": "/api/index.py" },
+    { "source": "/auth/(.*)", "destination": "/api/index.py" },
+    { "source": "/projects", "destination": "/api/index.py" },
+    { "source": "/projects/(.*)", "destination": "/api/index.py" },
+    { "source": "/review", "destination": "/api/index.py" },
+    { "source": "/analyze", "destination": "/api/index.py" },
+    { "source": "/health", "destination": "/api/index.py" }
+  ]
+}

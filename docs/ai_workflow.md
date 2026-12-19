@@ -1,6 +1,10 @@
-# AI Requirements Workflow
+# AI workflow
 
-1. **Ingest**: Accept plain text, `.pdf` (via `pdf.js`), or `.docx` (via `mammoth.js`).
-2. **Extract & Trace**: Split client prose into discrete requirements linked to verbatim source quotes.
-3. **Detect Ambiguity**: Flag subjective terms (`fast`, `modern`, `seamless`, etc.) and offer 1-click measurable rewrites.
-4. **Clarify & Protect Scope**: Compile Missing/Unclear items into copyable client messages, check mid-project scope creep, record digital client sign-off, and export the handoff report.
+1. Receive the original client request.
+2. Extract candidate requirements with verbatim evidence and source offsets.
+3. Match evidence and classify each item as Confirmed, Unclear, or Missing.
+4. Detect contradictions and downgrade affected requirements.
+5. Generate a confirmed-only brief and deliverables checklist.
+6. Generate prioritized clarification questions for unresolved fields.
+
+Never invent assumptions. Unresolved fields remain `To be confirmed`.

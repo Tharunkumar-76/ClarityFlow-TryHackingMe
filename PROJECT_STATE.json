@@ -1,0 +1,75 @@
+{
+  "project": "ClarityFlow",
+  "checkpoint": 11,
+  "phase": "Requirement intelligence",
+  "status": "local_validation",
+  "completed_features": [
+    "Local review session with exact evidence and assumed phase labels",
+    "Ranked draft and approval events with stale-write protection",
+    "Frozen scope, one-request worksheet, server totals and version history",
+    "Atomic clause-level extraction (store, integrations, page ranges, relative timelines, budget, assets, auth)",
+    "Cross-message page-count conflicts",
+    "Domain-aware gaps: catalogue size, physical-vs-digital before shipping",
+    "Exact quote offsets",
+    "Homepage analysis uses shared /analyze engine (browser fallback labelled)",
+    "Missing items no longer labelled 'Source evidence available'",
+    "POST /projects/{id}/messages and /analyze",
+    "Project-type-aware missing checks",
+    "Prompt-injection flagging (read-only analysis)",
+    "Readiness = documented deduction formula with listed reasons",
+    "Tentative/negation/vague detection"
+  ],
+  "partially_completed_features": [
+    "Workspace UI uses new /analyze but has no add-message or conflict screen",
+    "Lifecycle stores project JSON blob in SQLite"
+  ],
+  "pending_features": [
+    "Design tokens + Plus Jakarta/Inter/JetBrains Mono across both frontends",
+    "Prompt-first homepage; move dashboard/toolkit/problem sections to own pages",
+    "Unified sidebar + command palette across frontend and Studio",
+    "Clarification answer options (6/7/8 pages, style directions) in workspace",
+    "Brief/estimate exports (PDF/CSV/MD/JSON)",
+    "Blueprint approval -> Studio handoff",
+    "Traceability matrix",
+    "Normalized DB + Alembic",
+    "Document upload",
+    "Team member role",
+    "Reduced-motion audit, 320px layouts",
+    "Add-message and conflict UI in workspace"
+  ],
+  "verified_tests": [
+    "pytest tests: 11 passed",
+    "studio pytest (cd studio): 6 passed",
+    "studio/frontend: npm ci, npm run build, npm run lint (0 warnings, 0 errors) passed",
+    "Playwright (headless Chromium): homepage prompt -> shared analysis -> results, no page errors"
+  ],
+  "failed_tests": [],
+  "known_limitations": [
+    "Studio frontend not rebuilt or linted",
+    "No live AI provider verified",
+    "Uploaded ZIP lacked AI_HANDOFF.md, PROJECT_STATE.json, FILE_MANIFEST.tsv; recreated here from source inspection"
+  ],
+  "requires_credentials": [
+    "OPENAI_API_KEY for AI extraction"
+  ],
+  "last_updated": "2026-12-19",
+  "version": "ClarityFlow-Guided-Workspace",
+  "base_version": "Round3-Original-UI",
+  "current_phase": 5,
+  "last_completed_phase": 4,
+  "latest_checkpoint": "ClarityFlow-Guided-Workspace.zip",
+  "startup_command": "sh Start-ClarityFlow.command",
+  "next_action": "Read REMAINING_TASKS.md",
+  "untested_features": [
+    "Physical browser layout and downloads",
+    "Public deployment",
+    "Live AI"
+  ],
+  "completed_batches": [
+    "UI and interactive homepage",
+    "Evidence and documents",
+    "Approval controls",
+    "Change worksheet",
+    "QA, handoff and workspace reader with summary filters, direct tools, login, isolated demo and AI handoff"
+  ]
+}

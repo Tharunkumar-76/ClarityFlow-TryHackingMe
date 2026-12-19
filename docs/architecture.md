@@ -1,5 +1,8 @@
-# ClarityFlow Architecture
+# ClarityFlow architecture
 
-- **Frontend (`frontend/`)**: Includes a zero-setup standalone `frontend/index.html` (open directly in any browser) plus modular React + Tailwind source components in `frontend/src/`.
-- **Backend (`backend/`)**: FastAPI REST service exposing `/api/v1/health`, `/api/v1/analyze`, and `/api/v1/scope-check`.
-- **AI Engine (`ai/`)**: Multi-stage extraction, vague-term classification, evidence matching, missing-scope detection, clarification question generation, and project brief synthesis.
+- `frontend/`: responsive browser experience and workspace UI.
+- `backend/`: FastAPI application, request/response schemas, API routes, and orchestration service.
+- `ai/`: prompts, model adapters, and AI pipeline.
+- `tests/`: backend, AI, and integration test suites.
+
+The frontend currently runs as a zero-build HTML/CSS/JavaScript prototype for easy review. The React/Vite migration can happen component-by-component without changing the API contract. The API's current analysis service is rule-based scaffolding, not production AI.

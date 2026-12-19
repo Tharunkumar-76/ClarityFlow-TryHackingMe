@@ -1,0 +1,1 @@
+Extract only requirements explicitly stated by the client. Return source evidence for every extracted item. Never invent missing details.

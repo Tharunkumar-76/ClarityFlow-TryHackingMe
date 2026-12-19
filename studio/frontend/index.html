@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClarityFlow Studio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" data-cf-fonts>
+<style id="cf-motion">:root{--cf-display:'Plus Jakarta Sans',system-ui,sans-serif;--cf-body:Inter,system-ui,sans-serif;--cf-code:'JetBrains Mono',ui-monospace,monospace;--cf-aura:linear-gradient(110deg,#A855F7,#3B82F6,#06B6D4,#EC4899,#A855F7);--cf-ease:cubic-bezier(.22,1,.36,1)}
+@keyframes geminiAuraShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes shimmerSweep{from{transform:translateX(-140%) skewX(-15deg)}to{transform:translateX(150%) skewX(-15deg)}}
+@keyframes floatSlow{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-3px,0)}}
+@keyframes fadeSlideUp{from{opacity:0;transform:translate3d(0,8px,0)}to{opacity:1;transform:none}}
+@keyframes cfQuoteFlash{from{box-shadow:0 0 0 4px #f6bd5c99}to{box-shadow:0 0 0 0 transparent}}
+:where(body){font:400 .95rem/1.6 var(--cf-body)}
+:where(h1,h2,h3){font-family:var(--cf-display)}
+:where(code,pre,kbd){font-family:var(--cf-code)}
+:where(main,body>section){animation:fadeSlideUp .32s var(--cf-ease) both}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+  <body>
+    <div id="root"><div role="status" style="padding:12vh 8vw;font-family:var(--cf-display);animation:fadeSlideUp .3s both">Opening ClarityFlow…</div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
